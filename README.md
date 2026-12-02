@@ -1,6 +1,6 @@
 # Titanic Survival Prediction with scikit-learn
 
-Predicting which passengers survived the Titanic, using Kaggle's "Titanic - Machine Learning from Disaster" competition. This is my first end-to-end machine learning project: baselines, exploratory analysis, feature engineering, a pipeline that cannot leak data, cross-validated model comparison, hyperparameter tuning, model explanation, error analysis, and a scored Kaggle submission.
+Predicting which passengers survived the Titanic, using Kaggle's "Titanic - Machine Learning from Disaster" competition. This is an end-to-end machine learning project: baselines, exploratory analysis, feature engineering, a pipeline that cannot leak data, cross-validated model comparison, hyperparameter tuning, model explanation, error analysis, and a scored Kaggle submission.
 
 | | |
 |---|---|
